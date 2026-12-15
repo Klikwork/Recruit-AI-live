@@ -1,3 +1,9 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/hr-hackathon", "destination": "/", "permanent": true },
+    { "source": "/hr-hackathon.html", "destination": "/", "permanent": true },
+    { "source": "/agenda", "destination": "/", "permanent": true },
+    { "source": "/agenda.html", "destination": "/", "permanent": true }
+  ]
 }

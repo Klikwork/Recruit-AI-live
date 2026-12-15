@@ -18,8 +18,6 @@ export default defineConfig(({ mode }) => {
         rollupOptions: {
           input: {
             main: path.resolve(__dirname, 'index.html'),
-            agenda: path.resolve(__dirname, 'agenda.html'),
-            hackathon: path.resolve(__dirname, 'hr-hackathon.html'),
           },
         },
       },

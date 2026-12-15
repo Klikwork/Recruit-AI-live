@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 
 // Small, dependency-free motion helpers for the hackathon page.
-// All CSS lives in hr-hackathon.html; prefers-reduced-motion switches everything to a static end state.
+// All CSS lives in index.html; prefers-reduced-motion switches everything to a static end state.
 
 export const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

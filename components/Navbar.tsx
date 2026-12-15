@@ -1,14 +1,6 @@
 import React from 'react';
 import { Container } from './ui';
-
-const links = [
-  { name: 'Agenda', href: '/agenda' },
-  { name: 'HR Hackathon', href: '/hr-hackathon' },
-];
-
-// Pages are served as /agenda or /agenda.html depending on the host, so compare without the extension.
-const current = () =>
-  typeof window === 'undefined' ? '' : window.location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+import { HACKATHON_CHECKOUT } from '../data/events';
 
 const Navbar: React.FC = () => (
   <header className="sticky top-0 z-50 bg-ink/85 backdrop-blur-md border-b border-white/10">
@@ -16,18 +8,15 @@ const Navbar: React.FC = () => (
       <a href="/" className="font-display text-lg font-extrabold text-white tracking-tight">
         Recruit AI <span className="text-sky-400">Live</span>
       </a>
-      <nav className="flex items-center gap-5 sm:gap-8 text-sm">
-        {links.map((l) => (
-          <a
-            key={l.href}
-            href={l.href}
-            aria-current={current() === l.href ? 'page' : undefined}
-            className="py-2 text-slate-300 hover:text-white transition-colors aria-[current=page]:text-white aria-[current=page]:underline aria-[current=page]:decoration-sky-400 aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
-          >
-            {l.name}
-          </a>
-        ))}
-      </nav>
+      <div className="flex items-center gap-5 text-sm">
+        <span className="hidden md:inline text-slate-400">HR Hackathon, di 2 feb 2027, Utrecht</span>
+        <a
+          href={HACKATHON_CHECKOUT}
+          className="btn-shine hidden sm:inline-flex px-4 py-1.5 rounded-full font-bold text-slate-950 bg-sky-400 hover:bg-sky-300 whitespace-nowrap"
+        >
+          Reserveer je plek
+        </a>
+      </div>
     </Container>
   </header>
 );
