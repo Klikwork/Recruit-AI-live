@@ -316,13 +316,10 @@ const HackathonPage: React.FC = () => {
         <ul className="flex gap-6 overflow-x-auto text-sm text-slate-400 whitespace-nowrap [mask-image:linear-gradient(to_right,black_85%,transparent)] lg:[mask-image:none] pr-8 lg:pr-0">
           {toc.map(([id, label]) => (
             <li key={id}>
-              <a href={`#${id}`} className={`nav-link block py-3.5 hover:text-white ${active === id ? 'is-active' : ''}`} aria-current={active === id ? 'true' : undefined}>{label}</a>
+              <a href={`#${id}`} className={`nav-link block py-3.5 whitespace-nowrap hover:text-white ${active === id ? 'is-active' : ''}`} aria-current={active === id ? 'true' : undefined}>{label}</a>
             </li>
           ))}
         </ul>
-        <a href={HACKATHON_CHECKOUT} className="btn-shine hidden lg:inline-flex px-4 py-1.5 rounded-full text-sm font-bold text-slate-950 bg-sky-400 hover:bg-sky-300 whitespace-nowrap">
-          Reserveer je plek
-        </a>
       </Container>
     </nav>
 
@@ -442,6 +439,9 @@ const HackathonPage: React.FC = () => {
             </Reveal>
           ))}
         </div>
+        <Reveal as="p" className="mt-10 text-slate-400 max-w-[65ch]">
+          Marcel en Bas stonden allebei op het podium van Recruit AI Live 2026, op 2 juni 2026 in Breukelen.
+        </Reveal>
       </Container>
     </Section>
 
@@ -522,7 +522,7 @@ const HackathonPage: React.FC = () => {
     </Section>
 
     {/* FAQ */}
-    <Section id="vragen" className="pb-32 lg:pb-20">
+    <Section id="vragen">
       <Container>
         <Reveal><H2>Veelgestelde vragen</H2></Reveal>
         <Reveal className="divide-y divide-white/10 border-y border-white/10 max-w-3xl">

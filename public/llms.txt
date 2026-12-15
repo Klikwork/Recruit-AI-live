@@ -1,8 +1,8 @@
 # Recruit AI Live
 
-> Recruit AI Live organiseert onafhankelijke events over AI in recruitment, zonder sponsors. Een initiatief van Klikwork Talent Imagineers (Klikwork BV) en Digitaal-Werven. Voertaal Nederlands.
+> Recruit AI Live organiseert praktische AI-events voor HR en recruitment, zonder sponsors. Een initiatief van Klikwork Talent Imagineers (Klikwork BV) en Digitaal-Werven. Voertaal Nederlands.
 
-## Komend event: HR Hackathon
+## HR Hackathon
 
 - Wat: eendaagse hackathon waarin HR-professionals en corporate recruiters met vibe coding hun eigen HR-applicatie bouwen. Je beschrijft in gewone taal wat je wilt en de AI schrijft de code. Programmeren hoeft niet.
 - Wanneer: dinsdag 2 februari 2027, 10:00 tot 16:00, inclusief lunch.
@@ -23,11 +23,11 @@ Vibe coding is software bouwen door in gewone taal te beschrijven wat je wilt. E
 
 ## Pagina's
 
-- [HR Hackathon, 2 februari 2027](https://recruitailive.com/hr-hackathon): programma, voorbeelden, prijzen, veelgestelde vragen en een brief om budget aan je manager te vragen.
-- [Agenda](https://recruitailive.com/agenda): komende events en eerdere edities.
-- [Recruit AI Live 2027](https://recruitailive.com/): de AI-conferentie voor recruitmentbureaus komt in het voorjaar van 2027 terug, deze keer in het Nederlands. Datum en locatie volgen.
+- [HR Hackathon, 2 februari 2027](https://recruitailive.com/): programma, voorbeelden, prijzen, veelgestelde vragen en een brief om budget aan je manager te vragen.
+- [Brief voor je manager (Word)](https://recruitailive.com/downloads/hr-hackathon-verzoek-aan-je-manager.docx)
+- [Inschrijven](https://go.klikwork.com/checkout/hr-hackathon-2-february-2027)
 
-## Eerdere editie
+## Eerdere editie: Recruit AI Live 2026
 
 Recruit AI Live 2026, 2 juni 2026, Van der Valk Hotel Breukelen. Voertaal Engels.
 
